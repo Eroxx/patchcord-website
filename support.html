@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patchcord: Support</title>
-<meta name="description" content="Help with Patchcord: getting two devices linked, sound, timing, plugins in your DAW, effects after a plugin, and Its Screen.">
+<meta name="description" content="Help with Patchcord: getting two devices linked, sound, timing, plugins in your DAW, effects after a plugin, and Its Window.">
 <meta name="theme-color" content="#062A31">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -24,8 +24,8 @@
   <p class="contact" data-email-line hidden>Email <a data-email href="#"></a> and say which devices you're using and which plugin.</p>
 
   <h2>Getting started</h2>
-  <p>Open Patchcord on both devices. Tap <b>How It Works</b> on either one and it walks you through the first time: which device runs the plugin and which one sends the notes and hears it, choosing the plugin, picking it on the other device, and playing.</p>
-  <p>You can choose the plugin from either device. On the one you play from, open <b>Play</b> and press <b>Choose a Plugin on</b> your other device: it lists that device's plugins, opens the one you pick and shares it, with nobody touching it. Patchcord has to be open there.</p>
+  <p>Open Patchcord on both devices. Tap <b>How It Works</b> on either one and it walks you through the first time, on the real screen: open Patchcord on your other device, pick what to play, and play it.</p>
+  <p>You can choose the plugin from either device. On the one you play from, press <b>Pick a Plugin</b> (&#8984;O) and choose your other device: it lists that device's plugins and opens the one you pick there, with nobody touching it. Patchcord has to be open there. Each plugin in use has a chip at the top; its <b>Close</b> closes it on the device it runs on (&#8984;W).</p>
 
   <h2>My devices don't find each other</h2>
   <ul>
@@ -36,7 +36,8 @@
 
   <h2>It's linked, but there's no sound</h2>
   <ul>
-    <li>Check <b>Where its sound plays</b>: <b>Here</b> brings it to the device you're holding, <b>There</b> leaves it on the device that runs the plugin.</li>
+    <li>Check <b>Where you hear it</b>: <b>This iPad</b> (or <b>This Mac</b>, <b>This iPhone</b>) brings the sound to the device you're holding; the other device's name leaves it there; <b>Knobs Only</b> sends no sound at all.</li>
+    <li>When Patchcord can tell why it's quiet, it says so under the plugin's name.</li>
     <li>Some iPad plugins need their own app opened once before they make sound anywhere. Open it, then try again.</li>
   </ul>
 
@@ -54,13 +55,13 @@
   <p>Open the file, then in Finder choose Go, Go to Folder, type <b>~/Library/Audio/Plug-Ins/VST3</b> and press Return. Drag both plugins into that folder, and rescan plugins in your DAW.</p>
 
   <h2>Sharing a synth from inside AUM</h2>
-  <p>Put <b>Patchcord Host</b> after the synth on its channel in AUM, then route Patchcord Host's MIDI out to the synth. Name the channel in Patchcord Host's window; your other device sees it under Play by that name. Its window checks both steps: it says when it hears the synth, and <b>Send a Test Note</b> shows whether the MIDI route works.</p>
+  <p>Put <b>Patchcord Host</b> after the synth on its channel in AUM, then route Patchcord Host's MIDI out to the synth. Name the channel in Patchcord Host's window; your other device finds it under <b>Pick a Plugin</b> by that name. Its window checks both steps: it says when it hears the synth, and <b>Send a Test Note</b> shows whether the MIDI route works.</p>
   <p>Your other device's knobs send MIDI CCs (Cutoff on CC 74, Resonance on CC 71, and more, listed in its window), and Previous and Next Preset send Program Changes. Many synths follow Cutoff and Resonance by themselves; map the others in the synth or with AUM's MIDI control. It works in hosts that route a plugin's MIDI out (AUM, apeMatrix, Drambo); it can't show the synth's own window on the other device.</p>
 
   <h2>Effects after a plugin</h2>
-  <p>Up to four effects can follow a shared plugin. They run on the device that runs the plugin, and its sound goes through them there before it comes to you. Add them on that device's <b>Share</b> card, or from the device you play it on with the button under the plugin's name (<b>Add Effects After It...</b>): it lists the effects on the other device. Their settings join the plugin's own, under <b>Knobs</b> and <b>All Settings</b>, and each one's window has its own button on <b>Its Screen</b>. A plugin opened by <a href="helper.html">Patchcord Helper</a> can have effects after it too, with the newest helper.</p>
+  <p>Up to four effects can follow a shared plugin. They run on the device that runs the plugin, and its sound goes through them there before it comes to you. Add them on that device, on the plugin's page (<b>Add an Effect After It...</b>), or from the device you play it on with the button under the plugin's name (<b>Add Effects After It...</b>): it lists the effects on the other device. Their settings join the plugin's own, under <b>Knobs</b> and <b>All Settings</b>, and each one's window has its own button on <b>Its Window</b>. A plugin opened by <a href="helper.html">Patchcord Helper</a> can have effects after it too, with the newest helper.</p>
 
-  <h2>Its Screen</h2>
+  <h2>Its Window</h2>
   <ul>
     <li><b>A Mac plugin on the iPad:</b> the Mac asks once to let Patchcord record the screen. Allow it, then <b>reopen Patchcord on the Mac</b>: macOS only lets an app record after it starts again. Choose Quit &amp; Reopen if macOS offers it, or press <b>Reopen Patchcord</b> in Patchcord. A plugin opened by Patchcord Helper needs Patchcord Helper turned on too, in the same list (System Settings, Privacy &amp; Security, Screen &amp; System Audio Recording). Only that plugin's window is sent, and you can touch it from the iPad.</li>
     <li><b>An iPad plugin on the Mac:</b> the iPad asks each time; tap Allow on the iPad. From an iPad you can look but not touch (iPadOS doesn't allow it), so turn its knobs with <b>Knobs</b> or <b>All Settings</b>.</li>

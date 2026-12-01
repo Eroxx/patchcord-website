@@ -27,7 +27,7 @@ b { color: var(--cream); font-weight: 600; }
 .top nav { display: flex; gap: 22px; margin-left: auto; }
 .top nav a { color: var(--soft); text-decoration: none; font-size: 15px; font-weight: 500; }
 .top nav a:hover { color: var(--cream); }
-.soon { font-size: 13px; font-weight: 600; color: var(--bg); background: var(--peach); padding: 6px 12px; border-radius: 99px; white-space: nowrap; }
+.soon { text-decoration: none; font-size: 13px; font-weight: 600; color: var(--bg); background: var(--peach); padding: 6px 12px; border-radius: 99px; white-space: nowrap; }
 
 main > section { padding: 96px max(20px, calc(50% - 600px)); }
 main > section > h2 { font-size: clamp(36px, 5vw, 56px); max-width: 860px; }
@@ -39,6 +39,7 @@ main > section > h2 { font-size: clamp(36px, 5vw, 56px); max-width: 860px; }
 .hero h1 { font-size: clamp(44px, 7.4vw, 92px); max-width: 1000px; margin: 0 auto 22px; }
 .lede { font-size: clamp(18px, 2vw, 22px); max-width: 720px; margin: 0 auto 26px; color: var(--soft); }
 .cta { display: flex; justify-content: center; align-items: center; gap: 14px; flex-wrap: wrap; }
+.pill.beta { background: var(--peach); color: var(--bg); text-decoration: none; }
 .pill { display: inline-block; white-space: nowrap; padding: 12px 22px; border-radius: 99px; border: 1.5px solid var(--peach); color: var(--cream); font-weight: 600; font-size: 16px; }
 .store-badge { display: inline-block; line-height: 0; margin: 11px 0; }
 .store-badge img { height: 44px; width: auto; }
