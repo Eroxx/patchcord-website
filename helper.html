@@ -76,7 +76,7 @@
 </footer>
 <script>
   // The helper's download, in one place. Empty until it's notarized and uploaded; then the button appears.
-  var HELPER_URL = "downloads/Patchcord-Helper.zip";
+  var HELPER_URL = "downloads/Patchcord-Helper.zip?v=0.2.92";   // the query makes a browser fetch the new zip, not a cached one
   var SUPPORT_EMAIL = "support@patchcordapp.com";
   if (HELPER_URL) { var b = document.querySelector("[data-helper-dl]"); b.href = HELPER_URL; b.hidden = false; document.querySelector("[data-helper-soon]").hidden = true; }
   var a = document.querySelector("[data-email]"); a.href = "mailto:" + SUPPORT_EMAIL; a.textContent = SUPPORT_EMAIL;
