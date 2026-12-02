@@ -27,6 +27,8 @@ b { color: var(--cream); font-weight: 600; }
 .top nav { display: flex; gap: 22px; margin-left: auto; }
 .top nav a { color: var(--soft); text-decoration: none; font-size: 15px; font-weight: 500; }
 .top nav a:hover { color: var(--cream); }
+.top nav a { white-space: nowrap; }
+@media (max-width: 1080px) { .top nav { gap: 14px; } .top nav a { font-size: 14px; } }
 .soon { text-decoration: none; font-size: 13px; font-weight: 600; color: var(--bg); background: var(--peach); padding: 6px 12px; border-radius: 99px; white-space: nowrap; }
 
 main > section { padding: 96px max(20px, calc(50% - 600px)); }
