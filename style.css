@@ -115,7 +115,7 @@ footer a { color: var(--soft); }
   main > section { padding-top: 64px; padding-bottom: 64px; }
   .duo { grid-template-columns: 1fr; gap: 0; max-width: 520px; }
   .laptop .base { margin: 0 -3%; }
-  .cord { height: 90px; width: 120px; margin: 4px auto; transform: rotate(90deg); }
+  .cord { height: 90px; width: 120px; margin: 22px auto; transform: rotate(90deg); }   /* turned, it stands 120 tall in a 90-tall box: the margin keeps it off the captions */
   .cards.three, .steps { grid-template-columns: 1fr; }
   .steps .shot.phone { max-width: 320px; }
   .feature { grid-template-columns: 1fr; gap: 28px; }
