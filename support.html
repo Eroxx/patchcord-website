@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patchcord: Support</title>
-<meta name="description" content="Help with Patchcord: getting two devices linked, sound, timing, plugins in your DAW, effects after a plugin, and a plugin's own window.">
+<meta name="description" content="Help with Patchcord: getting two devices linked, sound, timing, plugins in your DAW (Logic, GarageBand, Ableton), effects after a plugin, and a plugin's own window.">
 <meta name="theme-color" content="#062A31">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -59,6 +59,9 @@
 
   <h2>Using it in a DAW</h2>
   <p>Put <b>Patchcord Remote</b> on an instrument track, or <b>Patchcord FX</b> on any track to run its sound through an effect on your other device. Both come with the app as Audio Units (AUv3) on the Mac and iPad. Choose the plugin from your other device in its window, and play from the track.</p>
+  <h3 id="logic">Finding it in Logic Pro and GarageBand</h3>
+  <p>Logic and GarageBand list Audio Units by maker, so look under <b>Eric Linder</b>, not Patchcord. On an instrument track, click the instrument slot and choose <b>AU Instruments</b>, <b>Eric Linder</b>, <b>Patchcord Remote</b>. Patchcord FX is in an audio effect slot, under <b>Audio Units</b>, <b>Eric Linder</b>.</p>
+  <p>Not there? Open the Patchcord app once, then quit and reopen Logic, which only looks for new plugins when it starts. If it's still missing, choose Logic Pro, Settings, Plug-in Manager, select Eric Linder and press <b>Reset &amp; Rescan Selection</b>.</p>
   <h3 id="vst3">VST3, for Ableton Live with Audio Units turned off</h3>
   <p>The App Store can't install VST3 plugins, so they're a free download: Patchcord Remote and Patchcord FX, checked by Apple (notarized).</p>
   <div class="dl"><a class="pill dl-btn" href="downloads/Patchcord-VST3.dmg?v=0.2.92">Download the VST3 plugins (free, for macOS 14 or later)</a></div>
