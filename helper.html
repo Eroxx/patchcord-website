@@ -20,7 +20,7 @@
 </header>
 <main class="page">
   <h1>Patchcord Helper</h1>
-  <p class="lede-left">A small free Mac app that lets Patchcord open every plugin you own. You install it once and forget it.</p>
+  <p class="lede-left">A small free Mac app that lets Patchcord open every plugin you own, VST3 plugins included. You install it once and forget it.</p>
 
   <div class="dl">
     <a class="pill dl-btn" data-helper-dl hidden href="#">Download Patchcord Helper (free, for macOS 14 or later)</a>
@@ -31,6 +31,9 @@
   <p>Apps from the Mac App Store live in a sandbox: a safe space that keeps them out of the rest of your Mac. That's good for you, and Patchcord follows the rule.</p>
   <p>But many plugins keep their <b>license or sounds</b> elsewhere on your Mac, in places a sandboxed app isn't allowed to look. Opened inside Patchcord, they can't find them, so they won't start. KORG's Gadget instruments are like this, and so are some big sample libraries.</p>
   <p>Patchcord Helper runs those plugins outside the sandbox, the same way your DAW does, and hands them to Patchcord. Patchcord tells you when a plugin needs it; until then you don't need it at all.</p>
+  <h2>Your VST3 plugins</h2>
+  <p>By itself, Patchcord from the App Store can only open Audio Units. Plenty of plugins are installed as VST3 alone, especially for Bitwig and Ableton Live. With Patchcord Helper in your Applications folder, those show up in Patchcord's list too, on the Mac and on your other devices, and they open in the helper.</p>
+  <p>A plugin you have as both an Audio Unit and a VST3 is listed once, as the Audio Unit. Old plugins made only for Intel Macs can't open on an Apple silicon Mac in any app, so they don't appear.</p>
 
   <h2>What it does</h2>
   <ul>
@@ -76,7 +79,7 @@
 </footer>
 <script>
   // The helper's download, in one place. Empty until it's notarized and uploaded; then the button appears.
-  var HELPER_URL = "downloads/Patchcord-Helper.zip?v=0.2.92";   // the query makes a browser fetch the new zip, not a cached one
+  var HELPER_URL = "downloads/Patchcord-Helper.zip?v=0.2.99";   // the query makes a browser fetch the new zip, not a cached one
   var SUPPORT_EMAIL = "support@patchcordapp.com";
   if (HELPER_URL) { var b = document.querySelector("[data-helper-dl]"); b.href = HELPER_URL; b.hidden = false; document.querySelector("[data-helper-soon]").hidden = true; }
   var a = document.querySelector("[data-email]"); a.href = "mailto:" + SUPPORT_EMAIL; a.textContent = SUPPORT_EMAIL;
