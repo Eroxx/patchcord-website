@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patchcord Helper</title>
-<meta name="description" content="A small free Mac app that lets Patchcord from the App Store open every plugin you own, including the ones whose licenses and sounds live elsewhere on your Mac.">
+<meta name="description" content="A small free Mac app that lets the TestFlight version of Patchcord for Mac open every plugin you own, including the ones whose licenses and sounds live elsewhere on your Mac.">
 <meta name="theme-color" content="#062A31">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <header class="top">
@@ -21,6 +21,7 @@
 <main class="page">
   <h1>Patchcord Helper</h1>
   <p class="lede-left">A small free Mac app that lets Patchcord open every plugin you own, VST3 plugins included. You install it once and forget it.</p>
+  <p><b>Using <a href="mac.html">Patchcord for Mac</a> from this site? You don't need the helper:</b> that version opens every plugin itself. The helper is for the Mac version on TestFlight, which lives in Apple's sandbox.</p>
 
   <div class="dl">
     <a class="pill dl-btn" data-helper-dl hidden href="#">Download Patchcord Helper (free, for macOS 14 or later)</a>
@@ -32,7 +33,7 @@
   <p>But many plugins keep their <b>license or sounds</b> elsewhere on your Mac, in places a sandboxed app isn't allowed to look. Opened inside Patchcord, they can't find them, so they won't start. KORG's Gadget instruments are like this, and so are some big sample libraries.</p>
   <p>Patchcord Helper runs those plugins outside the sandbox, the same way your DAW does, and hands them to Patchcord. Patchcord tells you when a plugin needs it; until then you don't need it at all.</p>
   <h2>Your VST3 plugins</h2>
-  <p>By itself, Patchcord from the App Store can only open Audio Units. Plenty of plugins are installed as VST3 alone, especially for Bitwig and Ableton Live. With Patchcord Helper in your Applications folder, those show up in Patchcord's list too, on the Mac and on your other devices, and they open in the helper.</p>
+  <p>By itself, the sandboxed version can only open Audio Units. Plenty of plugins are installed as VST3 alone, especially for Bitwig and Ableton Live. With Patchcord Helper in your Applications folder, those show up in Patchcord's list too, on the Mac and on your other devices, and they open in the helper.</p>
   <p>A plugin you have as both an Audio Unit and a VST3 is listed once, as the Audio Unit. Old plugins made only for Intel Macs can't open on an Apple silicon Mac in any app, so they don't appear.</p>
 
   <h2>What it does</h2>
@@ -74,6 +75,7 @@
   <span>© 2026 Chai Wellness</span>
   <a href="privacy.html">Privacy</a>
   <a href="support.html">Support</a>
+  <a href="mac.html">Patchcord for Mac</a>
   <a href="helper.html">Patchcord Helper</a>
   <a class="discord" data-discord href="https://discord.gg/7tM6Ke3mNH" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2.1 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.5-13.7ZM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>Discord</a>
 </footer>

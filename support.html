@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <header class="top">
@@ -55,10 +55,11 @@
   <p>Inside a DAW, yes: Patchcord Remote tells your DAW how far behind the sound is, and the DAW lines it up, so recorded and bounced tracks land on the grid. Played live, you hear each note a little after you play it, about as much as the line says under <b>Details</b>. A USB-C cable makes that the shortest.</p>
 
   <h2>A plugin won't open on the Mac</h2>
-  <p>Patchcord from the App Store lives in Apple's sandbox, and some plugins keep their license or sounds where it isn't allowed to look. When Patchcord says a plugin needs <b>Patchcord Helper</b>, get the free helper from the <a href="helper.html">Patchcord Helper page</a>, put it in Applications and press Try Again. Patchcord starts it whenever it's needed.</p>
+  <p><a href="mac.html">Patchcord for Mac</a> from this site opens every plugin itself, including the ones that keep their license or sounds elsewhere on your Mac. If a plugin still won't open, Patchcord says why; a plugin made only for Intel Macs can't open on an Apple silicon Mac in any app.</p>
+  <p>Testing the Mac version on TestFlight? That one lives in Apple's sandbox, and some plugins need the free <a href="helper.html">Patchcord Helper</a> there. Patchcord for Mac from this site needs no helper.</p>
 
   <h2 id="vst3-plugins">My VST3 plugins don't show up</h2>
-  <p>Patchcord from the App Store opens Audio Units by itself, and VST3 plugins through the free <a href="helper.html">Patchcord Helper</a>. Put Patchcord Helper in Applications, then quit and reopen Patchcord on the Mac: a few seconds later your VST3 plugins are in its list, and your iPad or iPhone sees them too. Plugins made only for Intel Macs can't open on an Apple silicon Mac, so they stay out of the list.</p>
+  <p><a href="mac.html">Patchcord for Mac</a> lists and opens your VST3 plugins itself, from /Library/Audio/Plug-Ins/VST3 and the same folder in your home folder, and your iPad or iPhone sees them too. (The TestFlight Mac version needs <a href="helper.html">Patchcord Helper</a> for them.) A plugin you have as both is listed once, as the Audio Unit. Plugins made only for Intel Macs can't open on an Apple silicon Mac, so they stay out of the list.</p>
 
   <h2>Using it in a DAW</h2>
   <p>Put <b>Patchcord Remote</b> on an instrument track, or <b>Patchcord FX</b> on any track to run its sound through an effect on your other device. Both come with the app as Audio Units (AUv3) on the Mac and iPad. Choose the plugin from your other device in its window, and play from the track.</p>
@@ -66,7 +67,7 @@
   <p>Logic and GarageBand list Audio Units by maker, so look under <b>Eric Linder</b>, not Patchcord. On an instrument track, click the instrument slot and choose <b>AU Instruments</b>, <b>Eric Linder</b>, <b>Patchcord Remote</b>. Patchcord FX is in an audio effect slot, under <b>Audio Units</b>, <b>Eric Linder</b>.</p>
   <p>Not there? Open the Patchcord app once, then quit and reopen Logic, which only looks for new plugins when it starts. If it's still missing, choose Logic Pro, Settings, Plug-in Manager, select Eric Linder and press <b>Reset &amp; Rescan Selection</b>.</p>
   <h3 id="vst3">VST3, for Ableton Live with Audio Units turned off</h3>
-  <p>The App Store can't install VST3 plugins, so they're a free download: Patchcord Remote and Patchcord FX, checked by Apple (notarized).</p>
+  <p>Patchcord Remote and Patchcord FX as VST3 plugins are a separate free download, checked by Apple (notarized).</p>
   <div class="dl"><a class="pill dl-btn" href="downloads/Patchcord-VST3.dmg?v=0.2.92">Download the VST3 plugins (free, for macOS 14 or later)</a></div>
   <p>Open the file, then in Finder choose Go, Go to Folder, type <b>~/Library/Audio/Plug-Ins/VST3</b> and press Return. Drag both plugins into that folder, and rescan plugins in your DAW.</p>
 
@@ -88,6 +89,7 @@
   <span>© 2026 Chai Wellness</span>
   <a href="privacy.html">Privacy</a>
   <a href="support.html">Support</a>
+  <a href="mac.html">Patchcord for Mac</a>
   <a href="helper.html">Patchcord Helper</a>
   <a class="discord" data-discord href="https://discord.gg/7tM6Ke3mNH" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2.1 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.5-13.7ZM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>Discord</a>
 </footer>

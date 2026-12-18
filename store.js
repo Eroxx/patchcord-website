@@ -2,7 +2,7 @@
 // is live, paste its App Store URL (https://apps.apple.com/...) between the quotes and publish:
 // every [data-store-live] element (Apple's official badge) appears, linked to it, and every
 // [data-store-soon] element ("Coming to the App Store" and the like) disappears.
-var APP_STORE = "";
+var APP_STORE = "https://apps.apple.com/app/id6841199832";   // iPhone and iPad (on sale 4 Dec 2026); the Mac is a free download, mac.html
 (function () {
   if (!APP_STORE) return;
   document.querySelectorAll("[data-store-live]").forEach(function (el) {
