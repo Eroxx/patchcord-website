@@ -98,7 +98,7 @@ main > section > h2 { font-size: clamp(36px, 5vw, 56px); max-width: 860px; }
 
 /* closing */
 .close { text-align: center; }
-.close img { margin: 0 auto 24px; border-radius: 22px; }
+.close > img { margin: 0 auto 24px; border-radius: 22px; }   /* the icon only: not the App Store badge in .cta */
 .close h2 { margin: 0 auto 22px; }
 
 footer { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: center; padding: 36px 20px 48px; font-size: 14px; color: var(--soft); border-top: 1px solid rgba(251, 234, 212, 0.08); }
