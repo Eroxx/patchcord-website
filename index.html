@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -68,6 +68,19 @@
       <figcaption><b>On the iPad</b> you see it, turn it and play it</figcaption>
     </div>
   </figure>
+</section>
+
+<!-- 1b. The demo video (2026-12-20): a still and a play button; YouTube loads only when it's pressed (site.js) -->
+<section id="watch" class="watch">
+  <h2>Watch it work <em>(4 minutes)</em></h2>
+  <p>An iPad plays Kontakt, Arturia Pigments, Omnisphere and three effects on two Macs, over Wi-Fi and a USB-C cable.</p>
+  <div class="video" data-yt="81k_Thk886g">
+    <button type="button" aria-label="Play the Patchcord video, 4 minutes, from YouTube">
+      <img src="img/video-poster.webp" alt="Arturia Pigments' own window on the iPad, from the Patchcord video" width="1280" height="720" loading="lazy">
+      <span class="play" aria-hidden="true"></span>
+    </button>
+  </div>
+  <p class="video-note">Plays from YouTube. <a href="https://youtu.be/81k_Thk886g" target="_blank" rel="noopener">Watch it on YouTube</a></p>
 </section>
 
 <!-- 2. The problem, the way a producer feels it -->
@@ -250,7 +263,7 @@
   <img alt="">
 </div>
 
-<script src="site.js" defer></script>
+<script src="site.js?v=2" defer></script>
 <script src="store.js" defer></script>
 </body>
 </html>
